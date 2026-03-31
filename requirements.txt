@@ -23,7 +23,7 @@ tiktoken
 pydantic
 
 # Document loaders (RAG ingestion)
-pymupdf
+PyMuPDF
 unstructured
 
 # Optional (better text processing)
