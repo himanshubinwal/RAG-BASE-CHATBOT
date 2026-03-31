@@ -1,0 +1,31 @@
+streamlit
+
+# LangChain core ecosystem
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-mistralai
+
+# Environment variables
+python-dotenv
+
+# Vector database (RAG)
+faiss-cpu
+
+# Embeddings
+sentence-transformers
+
+# Token handling
+tiktoken
+
+# Data validation / parsing
+pydantic
+
+# Document loaders (RAG ingestion)
+pypdf
+unstructured
+
+# Optional (better text processing)
+beautifulsoup4
+requests
